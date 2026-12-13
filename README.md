@@ -6,10 +6,25 @@
  >
  </p>
 
+
+## What this project demonstrates
+
+This project explores **differentiable model predictive control (MPC) and imitation learning** for autonomous vehicle planning and control in the CARLA simulator. It demonstrates:
+
+- Formulating MPC as a learnable policy class for continuous state and action spaces
+- Differentiating through the MPC optimization using KKT conditions
+- Combining model-based control with imitation learning in PyTorch
+- Evaluating controllers through experiments, cost and trajectory analysis, and technical reports
+- Reporting limitations honestly: the vehicle tracks the reference for roughly the first 25 time steps before drifting, which motivates the future work described at the end of this README
+
+**Methods and tools:** Python, PyTorch, NumPy, CARLA, differentiable MPC, iLQR, conditional imitation learning.
+
+**Author:** Ricardo Paschoeto, Electronic and Computer Engineer working on data-driven AI/ML projects for industry. [Connect on LinkedIn](https://www.linkedin.com/in/ricardo-paschoeto-719a9824/)
+
 ## Index 
 
 * [Developers](#developers)
-* [Tecnologies Applied](#tecnologies-applied)
+* [Technologies Applied](#technologies-applied)
 * [Project Description](#project-description)
 * [CARLA Simulator](#carla-simulator)
 * [Motivation](#motivation)
@@ -28,7 +43,7 @@
 | [<img src="https://avatars.githubusercontent.com/u/19806622?s=40&v=4" width=115><br><sub>Ricardo Paschoeto </sub>](https://github.com/ricardpaschoeto) |  [<img src="https://avatars.githubusercontent.com/u/4451713?v=4" width=115><br><sub>Srikanth Vidapanakal</sub>](https://github.com/sreakdgeek) |
 | :---: | :---: |
 
-## Tecnologies Applied
+## Technologies Applied
  
  * PyTorch/numpy
  * CARLA Simulator
